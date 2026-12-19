@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.vercel
+
+android
+capacitor.config.json
+*.keystore
+*.jks
+.dev.vars
+.wrangler

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>NovaTools — Preset, Foto HD, Upload HD, Download</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090812">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-logo" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16v4M17 18h4M5 17v3M3.5 18.5h3"/></symbol>
+<symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9s-2.1-.8-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22 22 0 0 1-4 2z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6L22 7H5.1"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M3 7.5h4M3 12h18M3 16.5h4M17 3v18M17 7.5h4M17 16.5h4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+<symbol id="i-hist" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.8 9.8 0 0 0-6.7 2.7L3 8"/><path d="M3 3v5h5"/><polyline points="12 7 12 12 16 14"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+<symbol id="i-msg" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+<symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+<symbol id="i-paste" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></symbol>
+<symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+<symbol id="i-qr" viewBox="0 0 24 24"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3M21 21v.01M12 7v3a2 2 0 0 1-2 2H7M3 12h.01M12 3h.01M12 16v.01M16 12h1M21 12v.01M12 21v-1"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+<symbol id="i-pal" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.5-.7 1.5-1.5 0-.4-.15-.7-.4-1-.2-.3-.4-.6-.4-1 0-.8.7-1.5 1.5-1.5H16c3.3 0 6-2.7 6-6 0-4.4-4.5-8-10-8z"/></symbol>
+<symbol id="i-shrink" viewBox="0 0 24 24"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" x2="21" y1="10" y2="3"/><line x1="3" x2="10" y1="21" y2="14"/></symbol>
+</defs></svg>
+
+<div id="login">
+ <div class="lbox card">
+  <div class="logo"><svg class="i"><use href="#i-logo"/></svg></div>
+  <h1>NovaTools</h1>
+  <p class="sub mut">Preset · Foto HD · Upload HD · Download</p>
+  <label for="usr">Username</label>
+  <div class="fld"><svg class="i"><use href="#i-user"/></svg><input id="usr" class="inp" autocomplete="username" placeholder="nama pengguna"></div>
+  <label for="pw">Password</label>
+  <div class="fld"><svg class="i"><use href="#i-lock"/></svg><input id="pw" class="inp" type="password" autocomplete="current-password" placeholder="Password"></div>
+  <div class="err" id="lerr" role="alert"></div>
+  <button class="btn" id="lgo" type="button" style="width:100%;margin-top:6px">Masuk</button>
+  <button class="btn ghost" id="lreg" type="button" style="width:100%;margin-top:10px">Belum punya akun? Daftar</button>
+ </div>
+</div>
+
+<div id="app" class="hidden">
+ <header class="top">
+  <div class="logo"><svg class="i"><use href="#i-logo"/></svg></div><b>NovaTools</b><span class="sp"></span>
+  <span class="chip"><svg class="i"><use href="#i-user"/></svg><span id="who">tamu</span></span>
+  <button class="btn ghost" id="out" type="button" style="padding:8px 10px" aria-label="Keluar"><svg class="i"><use href="#i-out"/></svg></button>
+ </header>
+ <main>
+  <div class="hero">
+   <div class="ruler"><span>00:00</span><span>00:05</span><span>00:10</span><span>00:15</span><span>00:20</span></div>
+   <h2>Workspace Editor</h2>
+   <p class="mut">Lacak preset 5MB &amp; XML, pertajam foto, optimasi upload HD, simpan video, sampai order layanan digital.</p>
+   <div class="pills">
+    <button data-go="preset" type="button"><svg class="i"><use href="#i-target"/></svg>Preset</button>
+    <button data-go="foto" type="button"><svg class="i"><use href="#i-spark"/></svg>Foto HD</button>
+    <button data-go="bypass" type="button"><svg class="i"><use href="#i-rocket"/></svg>Upload HD</button>
+    <button data-go="dl" type="button"><svg class="i"><use href="#i-down"/></svg>Download</button>
+    <button data-go="ai" type="button"><svg class="i"><use href="#i-bot"/></svg>Caylin AI</button>
+    <button data-go="tools" type="button"><svg class="i"><use href="#i-wrench"/></svg>Tools</button>
+   </div>
+  </div>
+
+  <section class="pane on" id="p-preset"><div class="card">
+   <h3><svg class="i"><use href="#i-target"/></svg>Radar Preset</h3>
+   <p class="mut" style="margin:0">Cari video preset, lalu pindai caption dan komentarnya. Tautan 5MB &amp; XML dipisah otomatis.</p>
+   <div class="seg"><button id="mKey" class="on" type="button"><svg class="i"><use href="#i-search"/></svg>Kata Kunci</button><button id="mLink" type="button"><svg class="i"><use href="#i-link"/></svg>Link / Teks</button></div>
+   <div class="fld"><svg class="i"><use href="#i-search"/></svg><input id="pin" class="inp" placeholder="contoh: jedag jedug 5mb preset xml"></div>
+   <div class="row"><button class="btn" id="psearch" type="button"><svg class="i"><use href="#i-search"/></svg>Cari</button></div>
+   <div class="chips" id="chips"></div>
+   <div id="pstat" class="note hidden"></div>
+   <ul class="res" id="pres"></ul>
+   <h4>Koleksi Preset</h4>
+   <ul class="res" id="pkol"></ul>
+   <div class="note">Mode Link / Teks menerima link TikTok, YouTube, post Telegram publik, atau teks pesan yang berisi tautan.</div>
+  </div></section>
+
+  <section class="pane" id="p-foto"><div class="card">
+   <h3><svg class="i"><use href="#i-spark"/></svg>Pertajam Foto (HD)</h3>
+   <p class="mut" style="margin:0">AI super-resolution (ESRGAN) membangun detail baru, bukan sekadar memperbesar. Diproses di perangkatmu, tanpa upload.</p>
+   <label class="drop"><input id="fin" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+    <svg class="i"><use href="#i-img"/></svg><div><b>Pilih foto dari galeri</b></div><div class="mut" style="font-size:13px">Maks 15 MB · JPG, PNG, WEBP</div></label>
+   <label class="sm" for="fmodel">Kualitas</label>
+   <select id="fmodel" class="inp"><option value="slim2">Cepat — AI 2x</option><option value="slim4">Tajam — AI 4x</option><option value="thick2">Maksimal — AI 2x detail tinggi</option></select>
+   <div class="bar2 hidden" id="fbar"><i id="ffill"></i></div>
+   <div id="fstat" class="note hidden"></div>
+   <div id="fwrap" class="hidden">
+    <div class="cmp"><canvas id="cHD"></canvas><div class="tl" id="tl"><canvas id="cOrig"></canvas></div><div class="hnd" id="hnd"></div>
+     <span class="tag" style="left:8px">Asli</span><span class="tag" style="right:8px">HD</span></div>
+    <input type="range" id="slide" min="0" max="100" value="50" style="width:100%;margin-top:10px;accent-color:#8b5cf6" aria-label="Bandingkan asli dan HD">
+    <div class="row"><button class="btn" id="fdl" type="button"><svg class="i"><use href="#i-down"/></svg>Download HD</button><button class="btn ghost" id="fclr" type="button">Ganti foto</button></div>
+    <p class="mut" id="finfo" style="font-size:13px"></p>
+   </div>
+  </div></section>
+
+  <section class="pane" id="p-bypass"><div class="card">
+   <h3><svg class="i"><use href="#i-rocket"/></svg>Optimasi Upload HD</h3>
+   <p class="mut" style="margin:0">Render ulang video dengan bitrate tinggi supaya tidak pecah saat dikompres platform. Prosesnya berjalan di browser.</p>
+   <label class="drop"><input id="vin" type="file" accept="video/mp4,video/quicktime,video/webm" hidden>
+    <svg class="i"><use href="#i-film"/></svg><div><b>Pilih video MP4 / MOV</b></div><div class="mut" style="font-size:13px">Maks 300 MB</div></label>
+   <div id="vinfo" class="note hidden"></div>
+   <label class="opt"><input type="radio" name="m" value="ultra" checked><b>Ultra Original</b><small>Resolusi asli, 30 fps, bitrate sangat tinggi.</small></label>
+   <label class="opt"><input type="radio" name="m" value="smooth"><b>Smooth 60FPS</b><small>Bitrate stabil 60 fps. Unggah dengan privasi "Only Me" dulu.</small></label>
+   <button class="btn" id="vgo" type="button" style="width:100%;margin-top:14px" disabled><svg class="i"><use href="#i-play"/></svg>Proses Bypass HD</button>
+   <div class="bar2 hidden" id="vbar"><i id="vfill"></i></div>
+   <div id="vres" class="note hidden"></div>
+   <div class="note">Render berjalan sepanjang durasi video, jadi biarkan tab ini terbuka. Hasilnya bisa berformat MP4 atau WebM, tergantung browser. Ekstensi browser tidak termasuk dalam versi ini.</div>
+  </div></section>
+
+  <section class="pane" id="p-dl"><div class="card">
+   <h3><svg class="i"><use href="#i-down"/></svg>Simpan Video &amp; Audio</h3>
+   <p class="mut" style="margin:0">Ambil video tanpa watermark, foto slide, atau audio MP3.</p>
+   <div class="fld" style="margin-top:14px"><svg class="i"><use href="#i-link"/></svg><input id="din" class="inp" placeholder="Tempel link video"></div>
+   <div class="row"><button class="btn ghost" id="dpaste" type="button"><svg class="i"><use href="#i-paste"/></svg>Tempel</button><button class="btn" id="dgo" type="button"><svg class="i"><use href="#i-search"/></svg>Ambil Video</button></div>
+   <div id="dmsg" class="note hidden"></div><div id="dres"></div>
+  </div></section>
+
+
+  <section class="pane" id="p-hist"><div class="card">
+   <h3><svg class="i"><use href="#i-hist"/></svg>Histori</h3>
+   <p class="mut" style="margin:0">Hasil Foto HD terakhir (disimpan di perangkat ini).</p>
+   <div class="hist" id="hist"></div>
+   <div class="row"><button class="btn ghost" id="hclr" type="button"><svg class="i"><use href="#i-trash"/></svg>Hapus histori</button></div>
+  </div></section>
+
+  <section class="pane" id="p-ai"><div class="card wa">
+   <div class="wahead"><img src="/caylin.jpg" alt="Foto Caylin"><div><b>Caylin</b><span>online</span></div></div>
+   <p class="mut" id="amode" style="margin:0;font-size:12px"></p>
+   <div class="chat" id="chat" aria-live="polite"></div>
+   <div class="chatrow"><textarea id="ain" class="inp" rows="1" placeholder="Tulis pesan…"></textarea><button class="btn" id="asend" type="button" aria-label="Kirim"><svg class="i"><use href="#i-send"/></svg></button></div>
+   <div class="row"><button class="btn ghost" id="aclr" type="button"><svg class="i"><use href="#i-trash"/></svg>Hapus obrolan</button></div>
+  </div></section>
+
+  <section class="pane" id="p-tools"><div class="card">
+   <h3><svg class="i"><use href="#i-wrench"/></svg>Tools Lainnya</h3>
+   <p class="mut" style="margin:0">Alat tambahan yang semuanya jalan di perangkatmu, tanpa upload.</p>
+   <div class="chips" id="tchips">
+    <button data-t="cmp" class="on" type="button"><svg class="i"><use href="#i-shrink"/></svg> Kompres Foto</button>
+    <button data-t="qr" type="button"><svg class="i"><use href="#i-qr"/></svg> QR Code</button>
+    <button data-t="frm" type="button"><svg class="i"><use href="#i-cam"/></svg> Ambil Frame</button>
+    <button data-t="aud" type="button"><svg class="i"><use href="#i-music"/></svg> Video ke Audio</button>
+    <button data-t="pal" type="button"><svg class="i"><use href="#i-pal"/></svg> Palet Warna</button>
+   </div>
+   <div class="tp on" id="t-cmp">
+    <label class="drop"><input id="cin" type="file" accept="image/*" hidden><svg class="i"><use href="#i-img"/></svg><div><b>Pilih foto</b></div></label>
+    <div class="row"><select id="cw" class="inp"><option value="0">Ukuran asli</option><option value="1920">Lebar 1920</option><option value="1080" selected>Lebar 1080</option><option value="720">Lebar 720</option><option value="480">Lebar 480</option></select><select id="cf" class="inp"><option value="image/jpeg">JPG</option><option value="image/webp">WEBP</option><option value="image/png">PNG</option></select></div>
+    <label class="sm" for="cq">Kualitas</label><input type="range" id="cq" min="30" max="100" value="80" style="width:100%;accent-color:#8b5cf6">
+    <div class="row"><button class="btn" id="cgo" type="button" disabled>Proses</button></div>
+    <div id="cres" class="note hidden"></div>
+   </div>
+   <div class="tp" id="t-qr">
+    <label class="sm" for="qin">Teks atau link</label><input id="qin" class="inp" placeholder="https://...">
+    <div class="row"><button class="btn" id="qgo" type="button"><svg class="i"><use href="#i-qr"/></svg>Buat QR</button><button class="btn ghost" id="qdl" type="button" disabled><svg class="i"><use href="#i-down"/></svg>Download</button></div>
+    <canvas id="qcv" style="max-width:100%;margin-top:14px;border-radius:12px"></canvas>
+   </div>
+   <div class="tp" id="t-frm">
+    <label class="drop"><input id="fvin" type="file" accept="video/*" hidden><svg class="i"><use href="#i-film"/></svg><div><b>Pilih video</b></div></label>
+    <video id="fvid" controls playsinline style="width:100%;max-height:360px;margin-top:12px;border-radius:12px;background:#000" class="hidden"></video>
+    <div class="row"><button class="btn" id="fgo" type="button" disabled><svg class="i"><use href="#i-cam"/></svg>Ambil frame saat ini</button></div>
+    <div id="fres" class="note hidden"></div>
+   </div>
+   <div class="tp" id="t-aud">
+    <label class="drop"><input id="ain2" type="file" accept="video/*,audio/*" hidden><svg class="i"><use href="#i-music"/></svg><div><b>Pilih video atau audio</b></div><div class="mut" style="font-size:13px">Maks 100 MB · hasil WAV</div></label>
+    <div id="ares" class="note hidden"></div>
+   </div>
+   <div class="tp" id="t-pal">
+    <label class="drop"><input id="pin2" type="file" accept="image/*" hidden><svg class="i"><use href="#i-pal"/></svg><div><b>Pilih foto</b></div></label>
+    <div class="swatches" id="sw"></div>
+   </div>
+  </div></section>
+
+  <p class="mut" style="text-align:center;font-size:12px;margin-top:24px">Ketentuan Layanan · Kebijakan Privasi · © NovaTools</p>
+ </main>
+ <nav class="bar" id="nav">
+  <button data-go="preset" class="on" type="button"><svg class="i"><use href="#i-target"/></svg>Preset</button>
+  <button data-go="foto" type="button"><svg class="i"><use href="#i-spark"/></svg>Foto HD</button>
+  <button data-go="bypass" type="button"><svg class="i"><use href="#i-rocket"/></svg>Upload</button>
+  <button data-go="dl" type="button"><svg class="i"><use href="#i-down"/></svg>Download</button>
+  <button data-go="ai" type="button"><svg class="i"><use href="#i-bot"/></svg>AI</button>
+  <button data-go="tools" type="button"><svg class="i"><use href="#i-wrench"/></svg>Tools</button>
+  <button data-go="hist" type="button"><svg class="i"><use href="#i-hist"/></svg>Histori</button>
+ </nav>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
